@@ -51,10 +51,28 @@ display:grid;
     align-items: flex start;
     list-style-type: none;
     padding:0px;
-    height:50px;
-    width: fit-content;
-    justify-content: flex-start;
-    background-color:yellow;
+    margin:0;
+    gap:10px; /*adds spacing bewteen items*/
+}
+
+#ul li {
+    border: 2px solid black;
+    padding: 8px 16px;
+}
+
+.menu{
+    display:flex;
+    flex-direction: row;
+    align-items: flex start;
+    list-style-type: none;
+    padding:0px;
+    margin:0;
+    gap:10px;
+}
+
+.menu li {
+    border: 2px solid black;
+    padding: 8px 16px;
 }
 
 a {
@@ -64,96 +82,4 @@ a {
 a:hover {
     color:yellow;
 }
-
-#Contactus{
-    display:flex;
-    flex-direction: row;
-    align-items: flex start;
-    padding:10px;
-    border: 2px solid black;
-    height:50px;
-    width:70px;
-    background-color:yellow;
-}
-
-    #Contactus:hover{
-    background-color:red;
-}
-
-#Calendars{
-    display:flex;
-  flex-direction: row;
-    align-items: flex start;
-    padding:10px;
-    border: 2px solid black;
-    height:50px;
-    width:70px;
-    background-color:yellow;
-}
-
-#Calendars:hover{
-    background-color:red;
-}
-
-#Careers{
-    display:flex;
-  flex-direction: row;
-    align-items: flex start;
-    padding:10px;
-    border: 2px solid black;
-    height:50px;
-    width:70px;
-    background-color:yellow;
-}
-
-#Careers:hover{
-    background-color:red;
-}
-
-#EngagewithAPS{
-    display:flex;
-  flex-direction: row;
-    align-items: flex start;
-    padding:10px;
-    border: 2px solid black;
-    height:50px;
-    width:70px;
-    background-color:yellow;
-}
-
-#EngagewithAPS:hover{
-    background-color:red;
-}
-
-#District{
-    display: flex;
-  flex-direction: row;
-    align-items: flex start;
-    padding:10px;
-    border: 2px solid black;
-    height:50px;
-    width:70px;
-    background-color:yellow;
-}
-
-#District:hover{
-    background-color:red;
-}
-
-#Crisishelp{
-    display:flex;
-  flex-direction: row;
-    align-items: flex start;
-    padding:10px;
-    border: 2px solid black;
-    height:50px;
-    width:70px;
-    background-color:yellow;
-}
-
-#Crisishelp:hover{
-    background-color:red;
-}
-
-/* All of the hover commands, I added a id inside the main website*/
 
