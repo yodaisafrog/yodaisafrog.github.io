@@ -11,6 +11,20 @@ body{
             background: #e8751a;
     }
 
+    @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
+
+    ul {
+        font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" -1,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+    
     .submenu {
     display: none;
 }
@@ -23,7 +37,7 @@ body{
 /*styling image background colors*/
 .quick-link-list{
 display:grid;
-
+list-style-type:none;/*gets rid of bullet points*/
 }
 
 .quick-link-list img{
@@ -31,17 +45,22 @@ display:grid;
     height: 20vw;
 }
 
-#social{
+#social{/*instagram image*/
     width:30vw;
     height:30vw;
     align:center;
 }
 
 #branding{
-    width:300px;
-    height:200px;
+    width:200px;
+    height:250px;
 }
 
+.hero-image{/*picture of school building*/
+    width:80vw;
+    height:50vw;
+    align:center;
+}
 /*end of styling images, I added some divs between images with an id so I can style them*/
 
 /*Start of code for links*/
