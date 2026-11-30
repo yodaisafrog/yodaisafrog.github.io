@@ -51,6 +51,15 @@ display:grid;
     margin: 0;
     justify-content: space-around;
 }
+
+a {
+    color:darkblue; 
+}
+
+a:hover {
+    color:yellow;
+}
+
 #Contactus{
     flex-direction: row;
     align-items: flex start;
