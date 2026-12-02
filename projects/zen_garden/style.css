@@ -5,20 +5,50 @@
 
   All of your CSS goes in this file.
 */
+/*import for fonts*/
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:wght@800&family=Jacquarda+Bastarda+9&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght,CRSV,ELSH@-4,380,0,38.7&family=Jacquarda+Bastarda+9&family=Press+Start+2P&display=swap');
+    /* end of import for fonts*/
 
 body{/*font styling*/
-        background-color:#e8751a; 
+       font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+       background-color:#e8751a; 
     }
 
     ul {
-    
+    font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 380;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" -4,
+    "CRSV" 0,
+    "ELSH" 38.7,
+    "ELXP" 0;
 }
 h2{
-    @importurl(https://fonts.bunny.net/css);
-    font-family:"Aldrich, Alatsi, Alata";
+ font-family: "Bitcount Single", system-ui; 
+  font-optical-sizing: auto;
+  font-weight: <weight>100;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" -1,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
 }
     /*end of font styling*/
-    .submenu {
+/*hover effects*/    
+.submenu {
     display:none;
 }
 
@@ -26,7 +56,7 @@ h2{
 .menu-item:focus-within .submenu {
     display: lock;
 }
-
+/*end of hover effetcs*/
 /*styling image sizes*/
 
 #social{/*instagram image*/
@@ -37,7 +67,8 @@ h2{
 
 #branding{
     width:100vw;
-    height:15vw;
+    height:25vw;
+    background-color:grey;
 }
 
 .hero-image{/*picture of school building*/
