@@ -65,7 +65,7 @@ h2{
     align:center;
 }
 
-#branding{
+#logo img{/*arlington tech logo*/
     width:100vw;
     height:25vw;
     background-color:grey;
