@@ -37,7 +37,7 @@ h2{
 
 #branding{
     width:100vw;
-    height:25vw;
+    height:15vw;
 }
 
 .hero-image{/*picture of school building*/
@@ -109,7 +109,9 @@ background-color: none;
     list-style-type: none;
     padding: 0px;
     margin:0;
-    gap: 10vw
+    gap: 10vw;
+    height: 30vw;
+    width: 30vw;
 }
 
 .quick-link-list{
