@@ -33,6 +33,10 @@ body{
     "ELSH" 0,
     "ELXP" 0;
 }
+
+h2{
+    @import url(https://fonts.bunny.net/css);
+}
     
     .submenu {
     display: none;
@@ -100,7 +104,7 @@ list-style-type:none;/*gets rid of bullet points*/
 
 .menu li {
     border: 2px solid black;
-    padding: 8px 16px;i
+    padding: 8px 16px;
 }
 
 a {
@@ -112,4 +116,18 @@ a:hover {
 }
 /*end of code for links*/
 /*start of making images in grids*/
+
+.card-list{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 1rem;
+margin: 0, auto;
+padding:0px;
+width: 70vw;
+text-align: left;
+align: left;
+list-style: none;
+margin-left: 25px;
+background-color: none;
+}
 
