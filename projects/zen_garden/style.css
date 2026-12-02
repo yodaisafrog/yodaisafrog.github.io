@@ -53,11 +53,12 @@ h2{
     /*end of font styling*/
 
 body{/*code for mario background*/
-    background-image: url("images/mario.png");
+    background-image: url("images/star.png");
     background-size:auto;
     background-position:center;
     background-repeat: no-repeat;
     background-attachment: fixed;/*keeps image from moving while scrolling*/
+    background-color:red;
 }
 
 /*hover effects*/    
