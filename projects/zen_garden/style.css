@@ -42,7 +42,7 @@ body{/*font styling*/
 h2{
  font-family: "Bitcount Single", system-ui; 
   font-optical-sizing: auto;
-  font-weight: <weight>100;
+  font-weight: 500;
   font-style: normal;
   font-variation-settings:
     "slnt" -1,
@@ -51,6 +51,15 @@ h2{
     "ELXP" 0;
 }
     /*end of font styling*/
+
+body{/*code for mario background*/
+    background-image: url("images/mario.png");
+    background-size:auto;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;/*keeps image from moving while scrolling*/
+}
+
 /*hover effects*/    
 .submenu {
     display:none;
