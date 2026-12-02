@@ -51,6 +51,16 @@ h2{
 .quick-link-list{
 display:grid;
 list-style-type:none;/*gets rid of bullet points*/
+grid-template-columns: repeat(4, 1fr);
+gap: 1rem;
+margin: 0, auto;
+padding:0px;
+width: 70vw;
+text-align: left;
+align: left;
+list-style: none;
+margin-left: 0vw;
+background-color: none;
 }
 
 .quick-link-list img{
@@ -131,3 +141,12 @@ margin-left: 25px;
 background-color: none;
 }
 
+.card-list img{
+    display:flex;
+    flex-direction: column;
+    align-items: flex start;
+    list-style-type: none;
+    padding: 0px;
+    margin:0;
+    gap: 10vw
+}
