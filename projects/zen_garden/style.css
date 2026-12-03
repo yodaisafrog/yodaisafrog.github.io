@@ -2,11 +2,11 @@
   ITD110 Zen Garden Project
   Your name: Ryan Anderson
   Your design concept (one sentence):The arcade with those pixel fonts and bright colors that catch attention.
-
-  All of your CSS goes in this file.
+  Oh yeah i also added a mario like background image.
+  
 */
 /*import for fonts*/
-  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:wght@800&family=Jacquarda+Bastarda+9&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght,CRSV,ELSH@-4,380,0,38.7&family=Jacquarda+Bastarda+9&family=Press+Start+2P&display=swap');
     /* end of import for fonts*/
@@ -77,11 +77,21 @@ body{/*code for mario background*/
     width:30vw;
     height:30vw;
     align:center;
+    background: linear-gradient(/*makes background rainbow*/
+    to right,
+    red,
+    orange,
+    yellow,
+    green,
+    blue, 
+    indigo,
+    violet
+    );
 }
 
 #logo img{/*arlington tech logo*/
     width:100vw;
-    height:25vw;
+    height:20vw;
     background-color:grey;
 }
 
@@ -148,17 +158,9 @@ background-color: none;
 }
 
 .card-list img{
-    display:flex;
-    flex-direction: column;
-    align-items: flex start;
-    list-style-type: none;
-    padding: 0px;
-    margin:0;
-    gap: 10vw;
-    height: 30vw;
-    width: 30vw;
+width:30vw;
+height:30vw;
 }
-
 .quick-link-list{
 display:grid;
 list-style-type:none;/*gets rid of bullet points*/
