@@ -6,9 +6,8 @@
   
 */
 /*import for fonts*/
-<meta name="viewport" content="width=device-width, initial-scale=1">
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
-    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:wght@800&family=Jacquarda+Bastarda+9&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Ops+One&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght,CRSV,ELSH@-4,380,0,38.7&family=Jacquarda+Bastarda+9&family=Press+Start+2P&display=swap');
     /* end of import for fonts*/
 table,tr,th,td{
@@ -30,16 +29,11 @@ body{/*font styling*/
     }
 
     ul {
-    font-family: "Bitcount Single", system-ui;
-  font-optical-sizing: auto;
-  font-weight: 380;
+    font-family: "Black Ops One", system-ui;
+  font-weight: 400;
   font-style: normal;
-  font-variation-settings:
-    "slnt" -4,
-    "CRSV" 0,
-    "ELSH" 38.7,
-    "ELXP" 0;
 }
+
 h2{
  font-family: "Bitcount Single", system-ui; 
   font-optical-sizing: auto;
@@ -97,7 +91,7 @@ body{/*code for mario background*/
 
 .hero-image{/*picture of school building*/
     width:80vw;
-    height:60vh;
+    height:50vh;
     align:center;
 }
 /*end of styling images*/
@@ -133,8 +127,8 @@ body{/*code for mario background*/
 .menu li {
     border: 2px solid black;
     padding: 8px 16px;
-   /* height:20%;
-    width:20%;*/
+    height:20%;
+    width:20vw;
 }
 
 a {
@@ -148,7 +142,7 @@ a:hover {
 a:focus {
     outline: 2px solid yellow;
     border-radius: 2px;
-    background-color:yellow;
+    background-color:green;
 }
 /*end of code for links*/
 /*start of making images in grids*/
