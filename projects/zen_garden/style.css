@@ -2,7 +2,7 @@
   ITD110 Zen Garden Project
   Your name: Ryan Anderson
   Your design concept (one sentence):The arcade with those pixel fonts and bright colors that catch attention.
-  Oh yeah i also added a mario like background image.
+  Oh yeah i also added a mario star background image.
   
 */
 /*import for fonts*/
@@ -68,8 +68,8 @@ body{/*code for mario background*/
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
-    display: lock;
-}
+    display: lock;}
+
 /*end of hover effetcs*/
 /*styling image sizes*/
 
@@ -77,8 +77,8 @@ body{/*code for mario background*/
     width:30vw;
     height:30vw;
     align:center;
-    background: linear-gradient(/*makes background rainbow*/
-    to right,
+    background: linear-gradient(/*makes background rainbow going vertically*/
+    to right,/*says the order listed is from left to right*/
     red,
     orange,
     yellow,
@@ -161,13 +161,14 @@ background-color: none;
 width:30vw;
 height:30vw;
 }
+
 .quick-link-list{
 display:grid;
 list-style-type:none;/*gets rid of bullet points*/
 grid-template-columns: repeat(4, 1fr);
 gap: 1rem;
 margin: 0, auto;
-padding:0px;
+padding:px;
 width: 90vw;
 text-align: left;
 align: left;
@@ -195,4 +196,10 @@ align: left;
 list-style: none;
 margin-left: 0vw;
 background-color: none;
+}
+
+#distirct-contact img {/*aps logo at the end*/
+    width:30vw;
+    height:20vw;
+    background-color:grey;
 }
