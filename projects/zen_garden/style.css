@@ -59,11 +59,19 @@ body{/*code for mario background*/
 /*hover effects*/    
 .submenu {
     display:none;
+    list-style-type:none;
+    left: 0;
+    padding:0;
+    margin:0;
+    width: max-content;
+    border:none;
+
 }
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
-    display: block;}
+    display: block;
+}
 
 /*end of hover effetcs*/
 /*styling image sizes*/
@@ -126,8 +134,8 @@ body{/*code for mario background*/
 
 .menu li {
     border: 2px solid black;
-    padding: 8px 16px;
-    height:20%;
+   /* padding: 8px 16px;*/
+    height:9%;
     width:20vw;
 }
 
