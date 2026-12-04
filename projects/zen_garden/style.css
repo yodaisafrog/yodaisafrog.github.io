@@ -6,6 +6,7 @@
   
 */
 /*import for fonts*/
+<meta name="viewport" content="width=device-width, initial-scale=1">
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:wght@800&family=Jacquarda+Bastarda+9&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Bitcount+Single:slnt,wght,CRSV,ELSH@-4,380,0,38.7&family=Jacquarda+Bastarda+9&family=Press+Start+2P&display=swap');
@@ -90,13 +91,13 @@ body{/*code for mario background*/
 
 #logo img{/*arlington tech logo*/
     width:100vw;
-    height:20vw;
+    height:30vh;
     background-color:grey;
 }
 
 .hero-image{/*picture of school building*/
     width:80vw;
-    height:50vw;
+    height:60vh;
     align:center;
 }
 /*end of styling images*/
@@ -177,7 +178,7 @@ list-style-type:none;/*gets rid of bullet points*/
 grid-template-columns: repeat(4, 1fr);
 gap: 1rem;
 margin: 0, auto;
-padding:px;
+padding:0px;
 width: 90vw;
 text-align: left;
 align: left;
@@ -188,7 +189,7 @@ background-color: lemonchiffon;
 
 .quick-link-list img{
     width: 20vw;
-    height: 20vw;
+    height: 20vh;
 }
 
 /*upcoming event griding*/
@@ -209,6 +210,6 @@ background-color: none;
 
 #distirct-contact img {/*aps logo at the end*/
     width:30vw;
-    height:20vw;
+    height:20vh;
     background-color:grey;
 }
