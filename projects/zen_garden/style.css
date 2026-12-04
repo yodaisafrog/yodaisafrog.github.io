@@ -68,7 +68,7 @@ body{/*code for mario background*/
 
 .menu-item:hover .submenu,
 .menu-item:focus-within .submenu {
-    display: lock;}
+    display: block;}
 
 /*end of hover effetcs*/
 /*styling image sizes*/
