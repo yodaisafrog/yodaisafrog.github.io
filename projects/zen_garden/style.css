@@ -214,3 +214,23 @@ background-color: none;
     height:20vh;
     background-color:grey;
 }
+
+/*phone screens*/
+
+@media screen and (max-width:600px) {
+    body{
+        font-size:14px;
+    }
+    h1 {
+        font-size: 26px;
+    }
+
+    img{
+        max-width:100%;
+        height:auto;
+    }
+
+    main{
+        padding:10px;
+    }
+
