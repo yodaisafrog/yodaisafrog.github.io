@@ -220,11 +220,40 @@ background-color: none;
 /*phone screens*/
 
 @media screen and (max-width:600px) {
+   
     body{
-        font-size:14px;
+        font-size:14px;/*sets default font size*/
+        background-size:cover;/*scales the background image to cover the screen*/
+        background-attachment:scroll;/*makes the background move as you scroll instead of staying stil*/
+        background-position:center;
     }
+
     h1 {
         font-size: 26px;
+        text-align:center;
+    }
+
+    h2{
+        font-size:21px;
+    }
+
+    #ul {
+        flex-direction: column;
+        align-items: center;
+        gap:10px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items:center;
+        gap:8px;
+    }
+    
+    .menu li{
+        width:90%;
+        height:auto;
+        text-align:center;
+        padding:10px;/*adds 10 px of space inside each item*/
     }
 
     img{
@@ -236,3 +265,9 @@ background-color: none;
         padding:10px;
     }
 
+    .card-list{
+        grid-template-columns: 1fr;/*on the phonwe the one column will now take up all the space*/
+        width:95%;
+        margin: 0 auto;
+        gap: 20px;
+    }
