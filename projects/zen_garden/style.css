@@ -107,7 +107,7 @@ body{/*code for mario background*/
 #ul{
     display:flex;
     flex-direction: row;
-    align-items: flex start;
+    align-items: start;
     list-style-type: none;
     padding:0px;
     margin:0;
