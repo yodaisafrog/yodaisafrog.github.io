@@ -100,7 +100,6 @@ body{/*code for mario background*/
 .hero-image{/*picture of school building*/
     width:80vw;
     height:50vh;
-    align:center;
 }
 /*end of styling images*/
 
@@ -112,7 +111,7 @@ body{/*code for mario background*/
     list-style-type: none;
     padding:0px;
     margin:0;
-    gap:10px; /*adds spacing bewteen items*/
+    gap:2vw; /*adds spacing bewteen items*/
 }
 
 #ul li {
@@ -148,9 +147,9 @@ a:hover {
 }
 
 a:focus {
-    outline: 2px solid yellow;
+    outline: 2px solid black;
     border-radius: 2px;
-    background-color:green;
+    background-color:grey;
 }
 /*end of code for links*/
 /*start of making images in grids*/
@@ -178,7 +177,7 @@ height:30vw;
 display:grid;
 list-style-type:none;/*gets rid of bullet points*/
 grid-template-columns: repeat(4, 1fr);
-gap: 1rem;
+gap: 2vw;
 margin: 0, auto;
 padding:0px;
 width: 90vw;
@@ -191,7 +190,7 @@ background-color: lemonchiffon;
 
 .quick-link-list img{
     width: 15vw;
-    height: 15vh;
+    height: 20vh;
 }
 
 /*upcoming event griding*/
