@@ -92,14 +92,16 @@ body{/*code for mario background*/
 }
 
 #logo img{/*arlington tech logo*/
-    width:100vw;
-    height:20vh;
+    width:100%;
+    max-width:100%;/*sets the maximum height it can be*/
+    height:auto;
     background-color:grey;
 }
 
 .hero-image{/*picture of school building*/
-    width:80vw;
-    height:50vh;
+    width:80%;
+    max-width:100%;
+    height:auto;
 }
 /*end of styling images*/
 
@@ -158,7 +160,7 @@ a:focus {
 display: grid;
 grid-template-columns: repeat(3, 1fr);
 gap: 1rem;
-margin: 0, auto;
+margin: 0 auto;
 padding:0px;
 width: 70vw;
 text-align: left;
