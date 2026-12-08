@@ -126,7 +126,7 @@ body{/*code for mario background*/
 .menu{
     display:flex;
     flex-direction: row;
-    align-items: flex start;
+    align-items: flex-start;
     list-style-type: none;
     padding:0px;
     margin:0;
@@ -217,7 +217,7 @@ background-color: none;
     background-color:grey;
 }
 
-/*phone screens*/
+/*code for phone screens*/
 
 @media screen and (max-width:600px) {
    
@@ -271,3 +271,37 @@ background-color: none;
         margin: 0 auto;
         gap: 20px;
     }
+
+    .card-list img{
+        width:100%;
+        height: auto;
+    }
+
+   .quick-link-list{
+       grid-template-columns: repeat(2, 1fr);/*cretaes 2 columns that are the same size as eachother*/
+       width:95%;
+       margin: 0 auto;
+       gap: 10px;
+   }
+
+   .quick-link-list img{
+       width: 100%;
+       height: auto;
+   }
+
+   #social{/*instgram*/
+       width:50vw;
+       height:50vh;
+   }
+
+   #distirct-contact img{
+       width:60%;
+       height:auto;
+   }
+   
+   table{
+       max-width:100%;
+       font-size:12px;
+   }
+
+   }
