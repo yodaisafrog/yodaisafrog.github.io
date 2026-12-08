@@ -79,6 +79,8 @@ body{/*code for mario background*/
 #social{/*instagram image*/
     width:30vw;
     height:30vw;
+    max-width:120px;
+    max-height:120px;
     background: linear-gradient(/*makes background rainbow going vertically*/
     to right,/*says the order listed is from left to right*/
     red,
@@ -223,8 +225,8 @@ background-color: none;
    
     body{
         font-size:14px;/*sets default font size*/
-        background-size:cover;/*scales the background image to cover the screen*/
-        background-attachment:scroll;/*makes the background move as you scroll instead of staying stil*/
+        background-size:250px;/*scales the background image to cover the screen in a certain amount of pixels once*/
+        background-attachment:no scroll;/*makes the background not move as you scroll instead of staying stil*/
         background-position:center;
     }
 
