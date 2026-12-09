@@ -98,6 +98,7 @@ body{/*code for mario background*/
     padding:0px;
     margin:0;
     gap:2vw; /*adds spacing bewteen items*/
+    background-color:orange;
 }
 
 #ul li {
@@ -115,6 +116,7 @@ body{/*code for mario background*/
     padding:0px;
     margin:0;
     gap:10px;
+    background-color:orange;
 }
 
 .menu li {
@@ -137,7 +139,10 @@ body{/*code for mario background*/
     margin:0;
     width: 100%;
     border:none;
+}
 
+#main-nav .submneu a:hover{
+background-color:#ffe082;
 }
 
 .menu-item:hover .submenu,
