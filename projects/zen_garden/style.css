@@ -95,7 +95,7 @@ body{/*code for mario background*/
 
 #logo img{/*arlington tech logo*/
     width:100%;
-    max-width:100%;/*sets the maximum height it can be*/
+    max-width:100%;/*sets the maximum width it can be*/
     height:auto;
     background-color:grey;
 }
@@ -166,10 +166,9 @@ margin: 0 auto;
 padding:0px;
 width: 70vw;
 text-align: left;
-align: left;
 list-style: none;
 margin-left: 25px;
-background-color: none;
+background-color: transparent;
 }
 
 .card-list img{
@@ -182,11 +181,10 @@ display:grid;
 list-style-type:none;/*gets rid of bullet points*/
 grid-template-columns: repeat(4, 1fr);
 gap: 2vw;
-margin: 0, auto;
+margin: 0 auto;
 padding:0px;
 width: 90vw;
 text-align: left;
-align: left;
 list-style: none;
 margin-left: 0vw;
 background-color: lemonchiffon;
@@ -203,14 +201,13 @@ display:grid;
 list-style-type:none;/*gets rid of bullet points*/
 grid-template-columns: repeat(2, 1fr);
 gap: 1rem;
-margin: 0, auto;
+margin: 0 auto;
 padding:0px;
 width: 50vw;
 text-align: left;
-align: left;
 list-style: none;
 margin-left: 0vw;
-background-color: none;
+background-color: transparent;
 }
 
 #distirct-contact img {/*aps logo at the end*/
@@ -225,9 +222,9 @@ background-color: none;
    
     body{
         font-size:14px;/*sets default font size*/
-        background-size:250px;/*scales the background image to cover the screen in a certain amount of pixels once*/
-        background-attachment:no scroll;/*makes the background not move as you scroll instead of staying stil*/
-        background-position:center;
+        background-size:250px auto;/*scales the background image to cover the screen in a certain amount of pixels once*/
+        background-attachment: scroll;/*makes the background not move as you scroll instead of staying stil*/
+        background-position:center center;/*makes it center vertically and horizontally*/
     }
 
     h1 {
