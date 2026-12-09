@@ -56,25 +56,7 @@ body{/*code for mario background*/
     background-color:red;
 }
 
-/*hover effects*/    
-.submenu {
-    display:none;
-    list-style-type:none;
-    left: 0;
-    padding:0;
-    margin:0;
-    width: max-content;
-    border:none;
-
-}
-
-.menu-item:hover .submenu,
-.menu-item:focus-within .submenu {
-    display: block;
-}
-
-/*end of hover effetcs*/
-/*styling image sizes*/
+/*styling solo images*/    
 
 #social{/*instagram image*/
     width:120px;
@@ -140,6 +122,30 @@ body{/*code for mario background*/
     padding: 8px;
     width:15vw;
 }
+
+.submenu li{
+    width:auto;
+    height:auto;
+    padding:8px;
+}
+
+.submenu {
+    display:none;
+    list-style-type:none;
+    left: 0;
+    padding:0;
+    margin:0;
+    width: 100%;
+    border:none;
+
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
+
 
 a {
     color:darkblue; 
