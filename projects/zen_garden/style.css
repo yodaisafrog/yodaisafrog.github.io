@@ -254,8 +254,8 @@ background-color: transparent;
         text-align:center;
 
     .menu {
-        flex-direction: column;
-        align-items:center;
+         display:grid;
+        grid-template-columns: repeat(3, 1fr);/*sets 3 equal columns fraction wise of the screen*/ 
         gap:8px;
     }
     
@@ -292,6 +292,7 @@ background-color: transparent;
        width:95%;
        margin: 0 auto;
        gap: 10px;
+       background-color:lemonchiffon;
    }
 
    .quick-link-list img{
