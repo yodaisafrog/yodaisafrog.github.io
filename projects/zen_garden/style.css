@@ -62,7 +62,7 @@ body{/*code for mario background*/
     width:100px;
     height:100px;
     display:block;/*puts image on it's own line*/
-    margin: 10px auto;/*centers it*/
+    margin-left:0;
     background: linear-gradient(/*makes background rainbow going vertically*/
     to right,/*says the order listed is from left to right*/
     red,
