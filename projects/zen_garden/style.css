@@ -184,7 +184,7 @@ height:30vw;
 .quick-link-list{
 display:grid;
 list-style-type:none;/*gets rid of bullet points*/
-grid-template-columns: repeat(4, 1fr);
+grid-template-columns: repeat(6, 1fr);
 gap: 2vw;
 margin: 0 auto;
 padding:0px;
@@ -196,11 +196,19 @@ background-color: lemonchiffon;
 }
 
 .quick-link-list img{
-    width: 15vw;
-    height: 20vh;
+    width: 10vw;
+    height: 15vh;
 }
 
-/*upcoming event griding*/
+#footer-nav{
+    display:grid;
+  /* grid-template-rows: repeat(2,1fr);
+    list-style-type:none;*/
+    gap:35px;
+    padding-left:20px;
+}
+
+    /*upcoming event griding*/
 .event{
 display:grid;
 list-style-type:none;/*gets rid of bullet points*/
@@ -216,7 +224,7 @@ background-color: transparent;
 }
 
 #distirct-contact img {/*aps logo at the end*/
-    width:30vw;
+    width:20vw;
     height:20vh;
     background-color:grey;
 }
