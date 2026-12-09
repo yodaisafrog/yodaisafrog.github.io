@@ -59,10 +59,10 @@ body{/*code for mario background*/
 /*styling solo images*/    
 
 #social{/*instagram image*/
-    width:120px;
-    height:120px;
-    max-width:100%;
-    max-height:120px;
+    width:100px;
+    height:100px;
+    display:block;/*puts image on it's own line*/
+    margin: 10px auto;/*centers it*/
     background: linear-gradient(/*makes background rainbow going vertically*/
     to right,/*says the order listed is from left to right*/
     red,
@@ -242,10 +242,16 @@ background-color: transparent;
     }
 
     #ul {
-        flex-direction:row;
-        align-items: center;
-        gap:10px;
+        display:grid;
+        grid-template-columns: repeat(3, 1fr);/*sets 3 equal columns fraction wise of the screen*/
+        gap:8px;
     }
+
+    #ul li{
+        width:auto;
+        height:auto;
+        padding:8px;
+        text-align:center;
 
     .menu {
         flex-direction: column;
