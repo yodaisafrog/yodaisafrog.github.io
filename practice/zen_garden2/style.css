@@ -1,0 +1,117 @@
+/*
+  ITD110 Zen Garden Project
+  Your name: Ryan Anderson
+  Your design concept (one sentence):The arcade
+
+  All of your CSS goes in this file.
+*/
+
+body{
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
+    font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" -1,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0; 
+            background: #e8751a;
+    }
+
+    @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:slnt,wght@-1,100..900&display=swap');
+
+    ul {
+        font-family: "Bitcount Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" -1,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+    
+    .submenu {
+    display: none;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
+/*styling image background colors*/
+.quick-link-list{
+display:grid;
+list-style-type:none;/*gets rid of bullet points*/
+}
+
+.quick-link-list img{
+    width: 20vw;
+    height: 20vw;
+}
+
+#social{/*instagram image*/
+    width:30vw;
+    height:30vw;
+    align:center;
+}
+
+#branding{
+    width:200px;
+    height:250px;
+}
+
+.hero-image{/*picture of school building*/
+    width:80vw;
+    height:50vw;
+    align:center;
+}
+/*end of styling images, I added some divs between images with an id so I can style them*/
+
+/*Start of code for links*/
+#utility-nav {
+  background-color: rgba(8, 20, 31, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#utility-nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 8px 20px;
+  max-width: var(--max-width);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 20px;
+}
+
+#utility-nav a {
+  color: #e2e8f0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  padding: 2px 4px;
+}
+
+#utility-nav a:hover {
+  color: #5eead4;
+  text-decoration: underline;
+}
+
+#utility-nav li:last-child a {
+  color: #fcd34d;
+  font-weight: 600;
+}
+
+
+  #utility-nav ul {
+    justify-content: flex-start;
+    gap: 6px 14px;
+  }
+
+
